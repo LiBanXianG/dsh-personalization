@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Personalization",
+    "description": "Adds a Personalization page under Settings. Persona, long-term memory notes, and the assistant's name for you load through two channels: an early system-prompt directive and a required runtime-context reminder that survives context suppression and compaction. Long-term memory is split into entries, and the entries matching the current user message are selected for each request. The notes are user-maintained; the assistant never writes to them. Values persist in the profile's user settings. Disabling the bundle withdraws the injected text and keeps the saved values.",
+    "detail": "docs/DETAIL.md"
+  }
+}
