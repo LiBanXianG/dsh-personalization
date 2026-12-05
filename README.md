@@ -28,12 +28,14 @@ DeepSeekHarness插件：在设置里提供个性化页面，把人设、长期�
 
 插件管理→添加插件，输入以下任一形式：
 
+- 仓库内压缩包（免下载直链）：
+  `https://raw.githubusercontent.com/LiBanXianG/dsh-personalization/main/release/dsh-personalization-1.0.0.tgz`
+  打不开时换成任一镜像：`https://gh-proxy.com/https://raw.githubusercontent.com/...`、`https://cdn.jsdelivr.net/gh/LiBanXianG/dsh-personalization@main/release/dsh-personalization-1.0.0.tgz`、`https://ghfast.top/https://raw.githubusercontent.com/...`
 - 本地压缩包绝对路径：`D:\某个目录\dsh-personalization-1.0.0.tgz`
 - 本地目录绝对路径：`D:\某个目录\dsh-personalization`
-- 发布后的公网压缩包地址：`https://example.com/dsh-personalization-1.0.0.tgz`
-- GitHub仓库：`https://github.com/<用户>/dsh-personalization`
+- GitHub仓库：`https://github.com/LiBanXianG/dsh-personalization`
 
-目录安装走link:，需要先在目录里执行一次pnpm install（.npmrc已指定hoisted布局）生成node_modules；压缩包安装按package.json声明的依赖正常解析，无需额外操作。
+目录安装走link:，需要先在目录里执行一次pnpm install（.npmrc已指定hoisted布局）生成node_modules；压缩包安装按package.json声明的依赖正常解析，无需额外操作。本机网络访问GitHub异常时，仓库导入会失败，优先用压缩包直链。
 
 ## 打包
 
